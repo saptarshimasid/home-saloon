@@ -1,0 +1,20 @@
+# logs
+*.log
+backend/uvicorn.log
+
+# OS files
+.DS_Store
+
+# python / backend
+backend/venv/
+backend/__pycache__/
+backend/**/*.pyc
+backend/saloon.db
+
+# node / frontend
+frontend/node_modules/
+frontend/.next/
+frontend/.netlify/
+frontend/out/
+frontend/build/
+frontend/.env*
